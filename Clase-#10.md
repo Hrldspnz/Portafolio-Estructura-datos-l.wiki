@@ -1,8 +1,10 @@
 ### Lista circular
 Una lista donde cada nodo tiene un sucesor, y el ultimo apunta al primero
 Se puede combinar con la doble lista para ir en ambas direcciones
-	A1<---->A2<---->A3
-	|________________|
+```
+A1<---->A2<---->A3
+|________________|
+```
 
 Para borrar solo cambia un poco en el caso del ultimo nodo
 ```javascript
