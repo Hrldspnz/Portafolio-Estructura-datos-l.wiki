@@ -29,37 +29,37 @@ Se definen atributos y comportamientos o métodos
 ## Conceptos importantes:
 
 ### Abstracción:
-	No es una representación fiel a la realidad
-	"El artista dibuja de acuerdo a su realidad"
-	Es una capacidad de los humanos para representar la realidad
+No es una representación fiel a la realidad
+"El artista dibuja de acuerdo a su realidad"
+Es una capacidad de los humanos para representar la realidad
 
 ### Encapsulacion:
-	En programación OO los métodos y atributos se almacenan en los objetos
-	Los objetos pueden ocultar información Eje:
-	Un microondas solo expone lo necesario y oculta su funcionamiento interior
+En programación OO los métodos y atributos se almacenan en los objetos
+Los objetos pueden ocultar información Eje:
+Un microondas solo expone lo necesario y oculta su funcionamiento interior
 
 ### Clases:
-	Son como moldes
-	Cada molde define como sera el objeto pero no el objeto en si
-	Se utiliza el objeto no la clase
-	Definen los atributos y métodos
-	Un atributo es una variable Eje: float, boolean, etc. Esta enlazada a un objeto
-	Los métodos son operaciones que hacen cambios en los atributos, son mensajes enviados a un objeto especifico
+Son como moldes
+Cada molde define como sera el objeto pero no el objeto en si
+Se utiliza el objeto no la clase
+Definen los atributos y métodos
+Un atributo es una variable Eje: float, boolean, etc. Esta enlazada a un objeto
+Los métodos son operaciones que hacen cambios en los atributos, son mensajes enviados a un objeto especifico
 
 ### Instancia:
-	Es crear un objeto usando la clase definida, no todas son parecidas 
-	Cada una es una entidad separada
-	El cambio en una instancia no afecta a otra a otra de la misma clase
-	Los métodos son ejecutados en una instancia especifica
+Es crear un objeto usando la clase definida, no todas son parecidas 
+Cada una es una entidad separada
+El cambio en una instancia no afecta a otra a otra de la misma clase
+Los métodos son ejecutados en una instancia especifica
 
 ### Herencia:
-	Es la concatenación de todas las clases anteriores
-	Se pueden compartir métodos y atributos por medio de esta, también puede agregar nuevos métodos
-	Es muy buena para reutilizar código
-	Es un tipo de relación, pero se se utilizan bajos niveles de herencia (1,2 niveles)
+Es la concatenación de todas las clases anteriores
+Se pueden compartir métodos y atributos por medio de esta, también puede agregar nuevos métodos
+Es muy buena para reutilizar código
+Es un tipo de relación, pero se se utilizan bajos niveles de herencia (1,2 niveles)
 
 ### Polimorfismo:
-	Esta relacionado con la herencia
-	Se implementa un mismo método pero se ejecuta de manera diferente
-	Se puede modificar sobreescribiendolo
-	Trata objetos diferentes como si fueran lo mismo
+Esta relacionado con la herencia
+Se implementa un mismo método pero se ejecuta de manera diferente
+Se puede modificar sobreescribiendolo
+Trata objetos diferentes como si fueran lo mismo
