@@ -1,0 +1,1 @@
+Para esta clase se realiza una actividad acerca del proceso de desarrollo de proyectos y como organizarse.
