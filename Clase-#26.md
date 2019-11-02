@@ -12,5 +12,5 @@ En caso de remover se remueve el valor con mas prioridad(la raíz), esto deja el
 ## Arboles N-arios
 En estos arboles los nodos pueden tener n cantidad de hijos, para esto en los nodos sus hijos se almacenan en listas
 
-##B trees
+## B trees
 Buscan administrar la memoria de mejor manera, gestiona grandes cantidades de datos
