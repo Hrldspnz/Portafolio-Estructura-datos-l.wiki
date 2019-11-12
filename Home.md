@@ -1,1 +1,1 @@
-# En esta wiki encontrara las diferentes clases, tareas y proyectos
+# En esta wiki encontrara las diferentes clases del curso Estructuras de datos 1
