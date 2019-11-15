@@ -10,7 +10,7 @@ Se puede implementar con listas enlazadas o matrices
 El problema que tiene es que el árbol puede estar des balanceado 
 
 #### Borrar un elemento 
-Para el caso de una hoja no hay problema simplemente se elimina, pero si no es una hoja se elimina y en su lugar se pone el nodo mayor en su lugar 
+Para el caso de una hoja no hay problema simplemente se elimina, pero si no es una hoja se elimina y en su lugar se pone el nodo mayor de el lado izquierdo o el nodo menor de la derecha
 
 ## AVL
 Es un árbol binario pero este esta balanceado 
